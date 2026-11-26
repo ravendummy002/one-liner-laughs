@@ -12,7 +12,7 @@ One one-liner: I told my computer I needed a break. It gave me a coffee break an
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (169 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (174 characters, one line, deterministic).
 
 ---
 
